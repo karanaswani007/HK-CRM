@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #101428;
+    font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+    color: #F4F6FB;
+  }
+  .glow {
+    position: absolute;
+    left: 50%;
+    top: 46%;
+    width: 860px;
+    height: 520px;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(ellipse at center, rgba(109, 94, 252, 0.38) 0%, rgba(109, 94, 252, 0.08) 42%, rgba(16, 20, 40, 0) 70%);
+  }
+  .panel {
+    position: absolute;
+    width: 168px;
+    top: 78px;
+    bottom: 78px;
+    border-radius: 22px;
+    background: rgba(244, 246, 251, 0.06);
+    border: 1px solid rgba(244, 246, 251, 0.14);
+  }
+  .panel.left { left: 48px; }
+  .panel.right { right: 48px; }
+  .bars { position: absolute; left: 22px; right: 22px; top: 36px; display: flex; flex-direction: column; gap: 18px; }
+  .bar {
+    height: 14px;
+    border-radius: 7px;
+    background: rgba(244, 246, 251, 0.16);
+  }
+  .bar.on { width: 78%; background: #6D5EFC; }
+  .bar.mid { width: 92%; }
+  .bar.short { width: 54%; }
+  .dots { position: absolute; left: 22px; bottom: 36px; display: flex; gap: 10px; }
+  .dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(244, 246, 251, 0.2);
+  }
+  .dot.a { background: #6D5EFC; }
+  .spark {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    top: 48px;
+  }
+  .cols {
+    position: absolute;
+    left: 22px;
+    right: 22px;
+    bottom: 36px;
+    height: 150px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+  }
+  .col {
+    flex: 1;
+    border-radius: 6px 6px 2px 2px;
+    background: rgba(244, 246, 251, 0.16);
+  }
+  .col.hi { height: 100%; background: #6D5EFC; }
+  .lockup {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .mark {
+    width: 54px;
+    height: 54px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: 292px;
+    line-height: 0.82;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+  }
+  h1 span { display: block; }
+  .rule {
+    width: 92px;
+    height: 6px;
+    border-radius: 3px;
+    background: #6D5EFC;
+    margin: 22px 0 16px;
+  }
+  .tag {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.46em;
+    color: #F4F6FB;
+    padding-left: 0.46em;
+  }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="panel left">
+    <div class="bars">
+      <div class="bar on"></div>
+      <div class="bar mid"></div>
+      <div class="bar short"></div>
+      <div class="bar"></div>
+    </div>
+    <div class="dots">
+      <div class="dot a"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="panel right">
+    <svg class="spark" viewBox="0 0 132 70" fill="none" aria-hidden="true">
+      <path d="M4 54 C22 54 28 40 42 36 C58 31 62 18 78 16 C96 14 104 28 128 8" stroke="#6D5EFC" stroke-width="5" stroke-linecap="round"/>
+      <path d="M4 58 C24 58 30 48 46 46 C64 43 70 34 86 36 C104 38 110 22 128 18" stroke="rgba(244,246,251,0.35)" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <div class="cols">
+      <div class="col" style="height:42%"></div>
+      <div class="col" style="height:58%"></div>
+      <div class="col" style="height:48%"></div>
+      <div class="col hi"></div>
+      <div class="col" style="height:72%"></div>
+    </div>
+  </div>
+  <div class="lockup">
+    <h1><span>HK</span><span>CRM</span></h1>
+    <div class="rule"></div>
+    <div class="tag">SALES PIPELINE</div>
+  </div>
+</body>
+</html>

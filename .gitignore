@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build and deployment output
+dist/
+.output/
+.nitro/
+.vercel/
+.tanstack/
+
+# Local environment and secrets
+.env
+.env.*
+
+# Workspace-specific generated configuration
+.grok/app-env.json
+.node_modules.lock
+
+# Test and tool output
+coverage/
+test-results/
+playwright-report/
+npm-debug.log*
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

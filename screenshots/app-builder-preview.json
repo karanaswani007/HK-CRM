@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "HK CRM",
+      "hasCanvas": false,
+      "bodyTextLen": 2229,
+      "bodyTextHash": "4ce03042e761f4cdce0eb5864ecd60a5c938f133b93600eeab0047b7941c491f",
+      "bodyTextPrefix": "HK CRM Funnel Copilot Teams Lead management for sales teams Turn",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "HK CRM",
+      "hasCanvas": false,
+      "bodyTextLen": 2208,
+      "bodyTextHash": "87df64087e4a268b1db2f83cd8ace4d39328e8bc8dc58733f661862281ccdd32",
+      "bodyTextPrefix": "HK CRM Lead management for sales teams Turn a spreadsheet of lea",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

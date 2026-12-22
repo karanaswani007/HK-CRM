@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/login",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "HK CRM",
+      "hasCanvas": false,
+      "bodyTextLen": 270,
+      "bodyTextHash": "67aca2a38feb62aaf64e46fd54efcedbc290d72a1cf384e0057eab81272bc0fc",
+      "bodyTextPrefix": "HK CRM Create your account Register once with your email and pas",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/login.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "HK CRM",
+      "hasCanvas": false,
+      "bodyTextLen": 270,
+      "bodyTextHash": "67aca2a38feb62aaf64e46fd54efcedbc290d72a1cf384e0057eab81272bc0fc",
+      "bodyTextPrefix": "HK CRM Create your account Register once with your email and pas",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/login-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/login.json"
+}

@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --color-canvas: #f4f6fb;
+  --color-card: #ffffff;
+  --color-ink: #14182b;
+  --color-muted: #6c7390;
+  --color-line: #e6e9f2;
+  --color-navy: #101428;
+  --color-navy-2: #1b2140;
+  --color-primary: #6d5efc;
+  --color-primary-2: #ece9ff;
+  --color-on-primary: #ffffff;
+  --color-good: #128a45;
+  --color-good-soft: #e7f8ee;
+  --color-warn: #c26a09;
+  --color-warn-soft: #fff3e2;
+  --color-danger: #e11d48;
+  --color-danger-soft: #ffe8ee;
+  --color-sidebar: #101428;
+  --color-sidebar-fg: #eceefe;
+  --color-sidebar-muted: #9aa3c7;
+  --color-series-a: #3b6cff;
+  --color-series-b: #8b5cf6;
+  --color-series-c: #14a36a;
+  --color-series-d: #f08a24;
+  --shadow-card: 0 1px 2px rgb(16 20 40 / 0.04), 0 10px 30px rgb(16 20 40 / 0.05);
+  --radius-card: 1.25rem;
+}
+
+.dark {
+  --color-canvas: #0c1020;
+  --color-card: #161b30;
+  --color-ink: #f2f4fb;
+  --color-muted: #a7adc6;
+  --color-line: #2a3150;
+  --color-primary-2: #2a2558;
+  --color-good-soft: #123224;
+  --color-warn-soft: #3a2a12;
+  --color-danger-soft: #3f1522;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+.copilot-banner {
+  background:
+    radial-gradient(120px 80px at 92% 20%, rgb(255 255 255 / 0.22), transparent 70%),
+    linear-gradient(105deg, var(--color-primary), #4d3de0 62%, var(--color-navy));
+  color: var(--color-on-primary);
+}
+
+.nav-active {
+  background: linear-gradient(90deg, var(--color-primary), #8578ff);
+  color: var(--color-on-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
